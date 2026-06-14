@@ -1,0 +1,123 @@
+{
+  "rahul_sharma": {
+    "pan": "ABCDE1234F",
+    "score": 742,
+    "score_band": "good",
+    "active_loans": [
+      {
+        "lender": "HDFC Bank",
+        "type": "car",
+        "outstanding": 180000,
+        "monthly_emi": 8000,
+        "dpd": "000000000000",
+        "status": "active"
+      }
+    ],
+    "total_outstanding": 180000,
+    "monthly_emi_obligations": 8000,
+    "credit_cards": 1,
+    "credit_card_outstanding": 12000,
+    "dpd_history": "000000000000",
+    "enquiries_last_6_months": 2,
+    "oldest_account_years": 4
+  },
+
+  "priya_mehta": {
+    "pan": "XYZPQ5678G",
+    "score": 541,
+    "score_band": "poor",
+    "active_loans": [
+      {
+        "lender": "Bajaj Finance",
+        "type": "personal",
+        "outstanding": 95000,
+        "monthly_emi": 5500,
+        "dpd": "030030000000",
+        "status": "active"
+      },
+      {
+        "lender": "ICICI Bank",
+        "type": "personal",
+        "outstanding": 60000,
+        "monthly_emi": 3500,
+        "dpd": "000000000000",
+        "status": "active"
+      }
+    ],
+    "total_outstanding": 155000,
+    "monthly_emi_obligations": 9000,
+    "credit_cards": 2,
+    "credit_card_outstanding": 45000,
+    "dpd_history": "030030000000",
+    "enquiries_last_6_months": 7,
+    "oldest_account_years": 1
+  },
+
+  "amit_kumar": {
+    "pan": "PQRST9012H",
+    "score": 785,
+    "score_band": "excellent",
+    "active_loans": [],
+    "total_outstanding": 0,
+    "monthly_emi_obligations": 0,
+    "credit_cards": 1,
+    "credit_card_outstanding": 5000,
+    "dpd_history": "000000000000",
+    "enquiries_last_6_months": 1,
+    "oldest_account_years": 8
+  },
+
+  "sneha_reddy": {
+    "pan": "LMNOP3456K",
+    "score": 698,
+    "score_band": "average",
+    "active_loans": [
+      {
+        "lender": "SBI",
+        "type": "home",
+        "outstanding": 2500000,
+        "monthly_emi": 22000,
+        "dpd": "000000000000",
+        "status": "active"
+      }
+    ],
+    "total_outstanding": 2500000,
+    "monthly_emi_obligations": 22000,
+    "credit_cards": 1,
+    "credit_card_outstanding": 8000,
+    "dpd_history": "000000000000",
+    "enquiries_last_6_months": 3,
+    "oldest_account_years": 6
+  },
+
+  "vikram_singh": {
+    "pan": "FGHIJ7890M",
+    "score": 610,
+    "score_band": "below_average",
+    "active_loans": [
+      {
+        "lender": "Kotak Bank",
+        "type": "personal",
+        "outstanding": 120000,
+        "monthly_emi": 6500,
+        "dpd": "000030000000",
+        "status": "active"
+      },
+      {
+        "lender": "Bajaj Finance",
+        "type": "consumer",
+        "outstanding": 35000,
+        "monthly_emi": 3000,
+        "dpd": "000000000000",
+        "status": "active"
+      }
+    ],
+    "total_outstanding": 155000,
+    "monthly_emi_obligations": 9500,
+    "credit_cards": 3,
+    "credit_card_outstanding": 62000,
+    "dpd_history": "000030000000",
+    "enquiries_last_6_months": 5,
+    "oldest_account_years": 3
+  }
+}

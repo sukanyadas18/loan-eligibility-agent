@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+jinja2
+langgraph
+langchain
+langchain-groq
+langchain-core
+groq
+openai-whisper
+torch
+requests
+python-dotenv
+pydantic
+typing-extensions

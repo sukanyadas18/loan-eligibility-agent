@@ -1,0 +1,141 @@
+{
+  "ABCDE1234F": {
+    "pan": "ABCDE1234F",
+    "name": "Rahul Sharma",
+    "dob": "1994-03-15",
+    "gender": "M",
+    "pan_valid": true,
+    "pan_type": "individual",
+    "pan_linked_to_aadhaar": true,
+    "aadhaar_number_masked": "XXXX-XXXX-3421",
+    "itr_filed": true,
+    "itr_income_last_year": 720000,
+    "address": {
+      "street": "42, Andheri West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400053"
+    },
+    "aadhaar": {
+      "aadhaar_valid": true,
+      "name": "Rahul Sharma",
+      "dob": "1994-03-15",
+      "gender": "M",
+      "mobile_linked": true,
+      "state": "Maharashtra",
+      "verification_status": "verified"
+    }
+  },
+
+  "XYZPQ5678G": {
+    "pan": "XYZPQ5678G",
+    "name": "Priya Mehta",
+    "dob": "2002-07-22",
+    "gender": "F",
+    "pan_valid": true,
+    "pan_type": "individual",
+    "pan_linked_to_aadhaar": true,
+    "aadhaar_number_masked": "XXXX-XXXX-7812",
+    "itr_filed": false,
+    "itr_income_last_year": 0,
+    "address": {
+      "street": "15, Kothrud",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411038"
+    },
+    "aadhaar": {
+      "aadhaar_valid": true,
+      "name": "Priya Mehta",
+      "dob": "2002-07-22",
+      "gender": "F",
+      "mobile_linked": true,
+      "state": "Maharashtra",
+      "verification_status": "verified"
+    }
+  },
+
+  "PQRST9012H": {
+    "pan": "PQRST9012H",
+    "name": "Amit Kumar",
+    "dob": "1979-11-05",
+    "gender": "M",
+    "pan_valid": true,
+    "pan_type": "individual",
+    "pan_linked_to_aadhaar": true,
+    "aadhaar_number_masked": "XXXX-XXXX-5634",
+    "itr_filed": true,
+    "itr_income_last_year": 960000,
+    "address": {
+      "street": "8, Vasant Vihar",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110057"
+    },
+    "aadhaar": {
+      "aadhaar_valid": true,
+      "name": "Amit Kumar",
+      "dob": "1979-11-05",
+      "gender": "M",
+      "mobile_linked": true,
+      "state": "Delhi",
+      "verification_status": "verified"
+    }
+  },
+
+  "LMNOP3456K": {
+    "pan": "LMNOP3456K",
+    "name": "Sneha Reddy",
+    "dob": "1988-04-18",
+    "gender": "F",
+    "pan_valid": true,
+    "pan_type": "individual",
+    "pan_linked_to_aadhaar": true,
+    "aadhaar_number_masked": "XXXX-XXXX-2291",
+    "itr_filed": true,
+    "itr_income_last_year": 1140000,
+    "address": {
+      "street": "22, Jubilee Hills",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": "500033"
+    },
+    "aadhaar": {
+      "aadhaar_valid": true,
+      "name": "Sneha Reddy",
+      "dob": "1988-04-18",
+      "gender": "F",
+      "mobile_linked": true,
+      "state": "Telangana",
+      "verification_status": "verified"
+    }
+  },
+
+  "FGHIJ7890M": {
+    "pan": "FGHIJ7890M",
+    "name": "Vikram Singh",
+    "dob": "1985-09-30",
+    "gender": "M",
+    "pan_valid": true,
+    "pan_type": "individual",
+    "pan_linked_to_aadhaar": true,
+    "aadhaar_number_masked": "XXXX-XXXX-8847",
+    "itr_filed": true,
+    "itr_income_last_year": 480000,
+    "address": {
+      "street": "5, Civil Lines",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": "302006"
+    },
+    "aadhaar": {
+      "aadhaar_valid": true,
+      "name": "Vikram Singh",
+      "dob": "1985-09-30",
+      "gender": "M",
+      "mobile_linked": true,
+      "state": "Rajasthan",
+      "verification_status": "verified"
+    }
+  }
+}

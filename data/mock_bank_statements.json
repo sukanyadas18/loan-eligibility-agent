@@ -1,0 +1,151 @@
+{
+  "rahul_sharma": {
+    "account_number": "XXXX1234",
+    "bank": "SBI",
+    "analysis_period": "12 months",
+    "monthly_summary": [
+      {"month": "Jul 2024", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 18000, "closing_balance": 34000},
+      {"month": "Aug 2024", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 21000, "closing_balance": 65000},
+      {"month": "Sep 2024", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 19000, "closing_balance": 98000},
+      {"month": "Oct 2024", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 22000, "closing_balance": 128000},
+      {"month": "Nov 2024", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 25000, "closing_balance": 155000},
+      {"month": "Dec 2024", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 30000, "closing_balance": 177000},
+      {"month": "Jan 2025", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 20000, "closing_balance": 209000},
+      {"month": "Feb 2025", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 18000, "closing_balance": 243000},
+      {"month": "Mar 2025", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 22000, "closing_balance": 273000},
+      {"month": "Apr 2025", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 19000, "closing_balance": 306000},
+      {"month": "May 2025", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 21000, "closing_balance": 337000},
+      {"month": "Jun 2025", "salary_credit": 60000, "emi_debits": 8000, "other_debits": 20000, "closing_balance": 369000}
+    ],
+    "derived": {
+      "average_monthly_salary": 60000,
+      "salary_consistency": "high",
+      "average_emi_outflow": 8000,
+      "average_balance": 199500,
+      "balance_drops_below_5k": 0,
+      "total_credits_12months": 720000,
+      "total_debits_12months": 336000,
+      "salary_credit_months": 12
+    }
+  },
+
+  "priya_mehta": {
+    "account_number": "XXXX5678",
+    "bank": "ICICI Bank",
+    "analysis_period": "12 months",
+    "monthly_summary": [
+      {"month": "Jul 2024", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 4000, "closing_balance": 2000},
+      {"month": "Aug 2024", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 5000, "closing_balance": 0},
+      {"month": "Sep 2024", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 3500, "closing_balance": 500},
+      {"month": "Oct 2024", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 4500, "closing_balance": 0},
+      {"month": "Nov 2024", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 3000, "closing_balance": 500},
+      {"month": "Dec 2024", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 4000, "closing_balance": 0},
+      {"month": "Jan 2025", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 3500, "closing_balance": 500},
+      {"month": "Feb 2025", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 4000, "closing_balance": 0},
+      {"month": "Mar 2025", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 3000, "closing_balance": 500},
+      {"month": "Apr 2025", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 4500, "closing_balance": 0},
+      {"month": "May 2025", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 3000, "closing_balance": 500},
+      {"month": "Jun 2025", "salary_credit": 12000, "emi_debits": 9000, "other_debits": 3500, "closing_balance": 0}
+    ],
+    "derived": {
+      "average_monthly_salary": 12000,
+      "salary_consistency": "high",
+      "average_emi_outflow": 9000,
+      "average_balance": 375,
+      "balance_drops_below_5k": 12,
+      "total_credits_12months": 144000,
+      "total_debits_12months": 150000,
+      "salary_credit_months": 12
+    }
+  },
+
+  "amit_kumar": {
+    "account_number": "XXXX9012",
+    "bank": "HDFC Bank",
+    "analysis_period": "12 months",
+    "monthly_summary": [
+      {"month": "Jul 2024", "salary_credit": 80000, "emi_debits": 0, "other_debits": 25000, "closing_balance": 55000},
+      {"month": "Aug 2024", "salary_credit": 80000, "emi_debits": 0, "other_debits": 28000, "closing_balance": 107000},
+      {"month": "Sep 2024", "salary_credit": 80000, "emi_debits": 0, "other_debits": 22000, "closing_balance": 165000},
+      {"month": "Oct 2024", "salary_credit": 80000, "emi_debits": 0, "other_debits": 30000, "closing_balance": 215000},
+      {"month": "Nov 2024", "salary_credit": 80000, "emi_debits": 0, "other_debits": 35000, "closing_balance": 260000},
+      {"month": "Dec 2024", "salary_credit": 80000, "emi_debits": 0, "other_debits": 40000, "closing_balance": 300000},
+      {"month": "Jan 2025", "salary_credit": 80000, "emi_debits": 0, "other_debits": 26000, "closing_balance": 354000},
+      {"month": "Feb 2025", "salary_credit": 80000, "emi_debits": 0, "other_debits": 24000, "closing_balance": 410000},
+      {"month": "Mar 2025", "salary_credit": 80000, "emi_debits": 0, "other_debits": 28000, "closing_balance": 462000},
+      {"month": "Apr 2025", "salary_credit": 80000, "emi_debits": 0, "other_debits": 25000, "closing_balance": 517000},
+      {"month": "May 2025", "salary_credit": 80000, "emi_debits": 0, "other_debits": 27000, "closing_balance": 570000},
+      {"month": "Jun 2025", "salary_credit": 80000, "emi_debits": 0, "other_debits": 30000, "closing_balance": 620000}
+    ],
+    "derived": {
+      "average_monthly_salary": 80000,
+      "salary_consistency": "high",
+      "average_emi_outflow": 0,
+      "average_balance": 334583,
+      "balance_drops_below_5k": 0,
+      "total_credits_12months": 960000,
+      "total_debits_12months": 340000,
+      "salary_credit_months": 12
+    }
+  },
+
+  "sneha_reddy": {
+    "account_number": "XXXX3456",
+    "bank": "Axis Bank",
+    "analysis_period": "12 months",
+    "monthly_summary": [
+      {"month": "Jul 2024", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 30000, "closing_balance": 43000},
+      {"month": "Aug 2024", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 28000, "closing_balance": 88000},
+      {"month": "Sep 2024", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 32000, "closing_balance": 129000},
+      {"month": "Oct 2024", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 29000, "closing_balance": 173000},
+      {"month": "Nov 2024", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 35000, "closing_balance": 211000},
+      {"month": "Dec 2024", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 40000, "closing_balance": 244000},
+      {"month": "Jan 2025", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 31000, "closing_balance": 286000},
+      {"month": "Feb 2025", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 28000, "closing_balance": 331000},
+      {"month": "Mar 2025", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 33000, "closing_balance": 371000},
+      {"month": "Apr 2025", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 30000, "closing_balance": 414000},
+      {"month": "May 2025", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 29000, "closing_balance": 458000},
+      {"month": "Jun 2025", "salary_credit": 95000, "emi_debits": 22000, "other_debits": 31000, "closing_balance": 500000}
+    ],
+    "derived": {
+      "average_monthly_salary": 95000,
+      "salary_consistency": "high",
+      "average_emi_outflow": 22000,
+      "average_balance": 270667,
+      "balance_drops_below_5k": 0,
+      "total_credits_12months": 1140000,
+      "total_debits_12months": 624000,
+      "salary_credit_months": 12
+    }
+  },
+
+  "vikram_singh": {
+    "account_number": "XXXX7890",
+    "bank": "Kotak Bank",
+    "analysis_period": "12 months",
+    "monthly_summary": [
+      {"month": "Jul 2024", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 20000, "closing_balance": 15500},
+      {"month": "Aug 2024", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 22000, "closing_balance": 29000},
+      {"month": "Sep 2024", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 19000, "closing_balance": 45500},
+      {"month": "Oct 2024", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 25000, "closing_balance": 56000},
+      {"month": "Nov 2024", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 18000, "closing_balance": 73500},
+      {"month": "Dec 2024", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 30000, "closing_balance": 79000},
+      {"month": "Jan 2025", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 21000, "closing_balance": 93500},
+      {"month": "Feb 2025", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 20000, "closing_balance": 109000},
+      {"month": "Mar 2025", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 22000, "closing_balance": 122500},
+      {"month": "Apr 2025", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 19000, "closing_balance": 139000},
+      {"month": "May 2025", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 21000, "closing_balance": 153500},
+      {"month": "Jun 2025", "salary_credit": 45000, "emi_debits": 9500, "other_debits": 20000, "closing_balance": 169000}
+    ],
+    "derived": {
+      "average_monthly_salary": 45000,
+      "salary_consistency": "high",
+      "average_emi_outflow": 9500,
+      "average_balance": 90417,
+      "balance_drops_below_5k": 0,
+      "total_credits_12months": 540000,
+      "total_debits_12months": 354000,
+      "salary_credit_months": 12
+    }
+  }
+}
